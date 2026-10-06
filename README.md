@@ -1,7 +1,7 @@
 # Multi-Agent-Decision-Support
 The LangFlow Multi-Agent Decision Copilot implements a multi-agent orchestration architecture where each sub-task is handed off to a specialized agent.   
 
-# LangFlow Multi-Agent Decision Copilot
+# Multi-Agent-Decision-Support
 
 A modular, multi-agent decision support system built using **LangFlow** and **OpenAI**. This platform decomposes complex product decision-making into specialized, single-responsibility AI agents—transitioning from a brittle single-agent baseline to a robust, red-teamed multi-agent pipeline integrated with **Notion**.
 

@@ -138,19 +138,6 @@ Copies the final output from the Publisher into the Notion Decision Memo workspa
 
 ---
 
-## Troubleshooting & Debugging
-
-| Failure Mode | Symptom | Fix / Prompt Adjustment |
-| --- | --- | --- |
-| **Planner misses constraints** | Memo ignores key requirements from brief | Add to Planner: *"MUST address every constraint in brief."*<br> |
-| **Researcher invents facts** | Memo claims unstated numbers | Add to Researcher: *"If not EXPLICITLY stated, it is an ASSUMPTION."*<br> |
-| **Synthesis just merges** | Vague "consider both options" output | Require: *"A says X; B says Y; We choose Z because..."*<br> |
-| **Critic too polite** | Feedback is generic ("Overall good") | Add to Critic: *"Assume memo is WRONG until proven. Be tough and specific."*<br> |
-| **Reviser ignores critique** | Memo remains unchanged after pass | Add to Reviser: *"Address EACH critique explicitly; move missing info into Assumptions/Unknowns."*<br> |
-| **Inflated confidence score** | Polished memo gets 90+ score despite missing data | Enforce: *"Unverified privacy/reliability constraints MUST cap the score."*<br> |
-
----
-
 ## Notion Database & Template Setup
 
 To utilize this agent flow, set up two Notion templates:

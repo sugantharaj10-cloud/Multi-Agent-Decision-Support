@@ -1,6 +1,4 @@
- 
-
-# Multi-Agent-Decision-Support
+# LangFlow Multi-Agent Decision Copilot
 
 A modular, multi-agent decision support system built using **LangFlow** and **OpenAI**. This platform decomposes complex product decision-making into specialized, single-responsibility AI agents—transitioning from a brittle single-agent baseline to a robust, red-teamed multi-agent pipeline integrated with **Notion**.
 
@@ -138,41 +136,22 @@ Copies the final output from the Publisher into the Notion Decision Memo workspa
 
 ---
 
-## Notion Database & Template Setup
+## Prerequisites & Credentials
 
-To utilize this agent flow, set up two Notion templates:
+| Service | Purpose | Required Credentials / Scope |
+| --- | --- | --- |
+| **LangFlow** | Orchestration & Multi-Agent Flow Builder | Local Instance or Hosted Environment
 
-### 1. Decision Brief Template (Input Page)
+ |
+| **OpenAI** | LLM Engine | API Key (`gpt-4o-mini` / `gpt-4o`)
 
-* **Title / Decision Name**
+ |
+| **Notion** | Workspace & Async Review | Integration Token & Target Database Access
 
-* **Problem Statement & Scope**
+ |
 
-* **Constraints** (Latency budgets, capacity, privacy)
-
-
-* **Options Considered** (Option A, B, C)
-
-
-* **Data & Known Evidence**
-
-* **Stakeholders & Approvers**
+---
 
 
-### 2. Decision Memo Template (Output Workspace)
+---
 
-* **Recommendation**
-
-* **Options Considered & Trade-offs**
-
-* **Risks & Mitigations**
-
-* **Assumptions & Unknowns**
-
-* **Next Steps (Owner + Timeline)**
-
-* **Escalate? (Yes/No + Reason)**
-
-* **Confidence Score & Rationale**
-
-* **What Would Increase Confidence**

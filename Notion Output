@@ -1,91 +1,245 @@
-# Notion Output: Decision Memo & Confidence Assessment
-
-Below is the structured, paste-ready format organized for a Notion **Decision Memo Page / Database Entry**.
+Here is sample output data for all four templates outlined in the document.
 
 ---
 
-## Page Properties / Database Fields
+### 1. Decision Brief Template (Input Data)
 
-| Property | Value / Setting |
-| --- | --- |
-| **Title / Decision Name** | Premium Subscription Tier Pilot Launch |
-| **Status** | Escalated / Pending Investigation |
-| **Escalate?** | **YES**  (Financial reliability & stakeholder alignment pending) |
-| **Confidence Score** | **65 / 100** |
-| **Primary Owner** | VP of Product / Finance Lead / Operations |
-| **Target Date** | Q3 Rollout Window |
+**Title / Decision Name:** Launch Premium Subscription Tier for NovaCart Core SKUs
+
+**Date Created:** October 6, 2026
+
+**Stakeholders:** VP of Product, Finance Lead, Operations
+
+* **Summary / Problem Statement:**
+We are evaluating whether to launch a Premium Subscription Tier for NovaCart’s top-performing product line. The tier would offer priority shipping, exclusive discounts, and early access to new products, with a target to increase Customer Lifetime Value (CLV) by 15% within 6 months.
+
+
+* **Constraints:**
+SRE latency budget must remain under 400ms (p95); Privacy/Legal review approval is required before rollout; rollout must include a kill switch.
+
+
+* **Options:**
+* **Option A:** Launch pilot in Q3 with top 2 SKUs.
+
+
+* **Option B:** Delay until full product catalog analysis is complete.
+
+
+* **Option C:** Launch a limited free tier first to gauge customer interest.
+
+
+
+
+* **Data & Evidence:**
+Current blended CLV is approximately $1,420; pilot rollout plan uses a 5% customer cohort.
+
+
+* **Unknowns & Questions:**
+Can our current revenue base support the investment? Which SKUs should anchor the subscription? What are conversion/weekly sales trends to justify timing?
+
+
+* **Risks & Triggers:**
+Privacy review not approved prior to launch; p95 latency exceeding target limits; financial model deficit.
+
+
+* **Additional Notes / References:**
+Decision required within 2 weeks.
+
+
 
 ---
 
-# === DECISION MEMO ===
+### 2. Decision Memo Template (Output Data)
 
-## 1. Recommendation
+**Recommendation:**
 
-Launch a pilot for the Premium Subscription Tier, including a detailed financial analysis and robust SKU selection criteria.
+Launch a pilot for the Premium Subscription Tier in Q3 covering the top 2 SKUs, subject to establishing a financial model and SKU selection criteria.
 
-## 2. Options Considered
+**Options Considered:**
 
 * **Option A:** Launch pilot in Q3 with top 2 SKUs, contingent on comprehensive financial analysis.
+
+
 * **Option B:** Delay until full product catalog analysis is complete, ensuring informed decisions.
+
+
 * **Option C:** Launch a limited free-tier first to gauge interest, while simultaneously conducting analysis.
 
-## 3. Trade-offs
-
-* **Option A:** Quick market entry but risks insufficient analysis leading to poor SKU performance and financial strain.
-* **Option B:** Comprehensive preparation but risks missing timely market presence and potential revenue.
-* **Option C:** Lower initial investment risk but may delay insights and demands for the premium tier.
-
-## 4. Risks & Mitigations
-
-* ⚠️ **Risk:** Insufficient revenue to support subscription tier.
-* 🛡️ **Mitigation:** Develop a financial model outlining key metrics such as current revenue streams and profitability forecasts.
 
 
-* ⚠️ **Risk:** Unclear SKU selection might lead to poor pilot performance.
-* 🛡️ **Mitigation:** Establish a clear framework for SKU selection based on historical sales performance and customer insights to justify inclusion.
+**Trade-offs:**
+
+* **Option A:** We gain fast market entry and initial cohort feedback; we risk potential financial strain if SKU performance drops.
 
 
-* ⚠️ **Risk:** Stakeholder misalignment could hinder buy-in.
-* 🛡️ **Mitigation:** Conduct thorough meetings with stakeholders to gather concerns and ensure transparency in decision-making processes.
+* **Option B:** We gain total analytical certainty across all product lines; we risk missing timely revenue opportunities and market presence.
 
 
-* ⚠️ **Risk:** Lack of customer interest might lead to pilot failure.
-* 🛡️ **Mitigation:** Gather customer insights through surveys or focus groups to assess demand for subscription services.
+* **Option C:** We gain lower initial financial risk; we risk delaying insights into true paid subscription demand.
 
 
 
-## 5. Assumptions & Unknowns
+**Risks & Mitigations:**
 
-* A detailed financial analysis framework and criteria is required to evaluate revenue support for the subscription model.
-* Specific sales data or customer feedback that supports the assumption of the top 2 SKUs' performance in a subscription model is not available.
-* Insights into customer demographics and preferences related to subscription services are currently lacking.
-* The potential consequences of failing to achieve the projected 15% increase in CLV within 6 months need clarification.
+* **Risk:** Insufficient revenue to support subscription tier investment.
 
-## 6. Escalation Status
 
-> **ESCALATE: YES** 
-> *Reason:* The concerns regarding financial reliability and stakeholder alignment necessitate thorough investigation to inform decision-making.
+* **Mitigation:** Develop a detailed financial model outlining revenue streams and profitability forecasts prior to launch.
 
-## 7. Next Steps & Action Items
 
-* [ ] **Finance Lead:** Prepare a comprehensive financial analysis. *(Timeline: Within 1 week)*
-* [ ] **VP of Product:** Define SKU selection criteria with sales data analysis. *(Timeline: Within 1 week)*
-* [ ] **Operations:** Collect and analyze customer insights on subscription services. *(Timeline: Within 2 weeks)*
+
+
+* **Risk:** Poor SKU selection leading to weak pilot performance.
+
+
+* **Mitigation:** Establish a framework for SKU selection using historical sales data and customer analytics.
+
+
+
+
+
+**Assumptions & Unknowns:**
+
+* **Assumption:** Top 2 core SKUs will drive subscription adoption across the 5% pilot cohort.
+
+
+* **Unknown:** Specific customer preference data for subscription services is currently unavailable.
+
+
+
+**Escalate?**
+
+**Yes** — Financial reliability models and stakeholder alignment require investigation prior to launch.
+
+**Confidence Score:**
+
+65 / 100
+
+**Confidence Rationale:**
+
+* The recommendation uses a controlled 5% pilot cohort to limit exposure.
+
+
+* Identified risks have clear mitigations planned.
+
+
+* Next steps assign explicit ownership and timelines.
+
+
+
+**What Would Increase Confidence:**
+
+* Present historical revenue and profit margin evidence showing capacity to absorb costs.
+
+
+* Collect detailed sales data on the proposed top 2 SKUs to validate selection.
+
+
+* Complete a risk analysis on the impact of missing the 15% CLV target.
+
+
+
+**Next Steps:**
+
+* **Finance Lead:** Prepare a comprehensive financial analysis within 1 week.
+
+
+* **VP of Product:** Define SKU selection criteria with sales data within 1 week.
+
+
+* **Operations:** Collect and analyze customer insights on subscription demand within 2 weeks.
+
+
 
 ---
 
-# === CONFIDENCE REPORT ===
+### 3. Planner Output Template (Sample Data)
 
-### Confidence Score: 65 / 100
+* **Task Decomposition:**
+* Clarify launch scope (5% cohort pilot) and success metrics.
 
-### Why (Confidence Rationale)
 
-* The recommendation includes a pilot program, giving an initial framework to evaluate customer interest and financial viability.
-* Mitigations for identified risks indicate proactive planning and responsiveness to stakeholder concerns.
-* Clear next steps with specific ownership and timelines foster accountability and structured execution.
+* Assess system reliability risks (timeouts, p95 latency vs 400ms SRE threshold).
 
-### What Would Increase Confidence
 
-* Provide evidence for current revenue capacity to support the investment by presenting historical revenue and profit margins.
-* Gather detailed sales data on the proposed top 2 SKUs, including historical performance and customer preferences to substantiate their selection.
-* Conduct a risk analysis regarding the potential impact of missing the 15% CLV target within 6 months, taking into account market dynamics and customer behavior.
+* Identify Privacy and Legal approval requirements.
+
+
+* Evaluate expected CLV upside (+15%) against evidence quality.
+
+
+* Define rollout guardrails (monitoring and canary kill switch).
+
+
+
+
+* **Missing Info:**
+* Load test results and latency metrics under expected pilot load.
+
+
+* Privacy review submission status and approval timeline.
+
+
+* SKU-level conversion baselines for subscription bundling.
+
+
+
+
+* **Decision Criteria:**
+* Reliability (p95 latency < 400ms).
+
+
+* Financial viability & CLV growth impact.
+
+
+* Reversibility & rollout safety (canary kill switch).
+
+
+
+
+
+---
+
+### 4. Researcher Output Template (Sample Data)
+
+* **Facts:**
+* Target CLV increase is 15% within 6 months.
+
+
+* Current blended CLV is $1,420.
+
+
+* Planned pilot scope is a 5% customer cohort with a kill switch.
+
+
+* Decision turnaround window is 2 weeks.
+
+
+
+
+* **Assumptions:**
+* Launching top 2 SKUs will generate sufficient demand to justify the subscription model.
+
+
+* Existing revenue base can support the required pilot investment.
+
+
+
+
+* **Unknowns / Questions:**
+* Which specific SKUs yield the highest conversion for subscription conversion?
+
+
+* What is the current system timeout/latency rate under peak load?
+
+
+
+
+* **Risk Triggers:**
+* Privacy or legal approvals are not granted prior to pilot rollout.
+
+
+* p95 latency exceeds 400ms during canary testing.
+
+
+* Financial analysis indicates pilot costs exceed projected CLV gains.

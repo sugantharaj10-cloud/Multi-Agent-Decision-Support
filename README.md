@@ -136,14 +136,15 @@ Copies the final output from the Publisher into the Notion Decision Memo workspa
 
 ---
 
-## Prerequisites & Credentials
+
+### Prerequisites & Credentials
 
 | Service | Purpose | Required Credentials / Scope |
 | --- | --- | --- |
 | **LangFlow** | Orchestration & Multi-Agent Flow Builder | Local Instance or Hosted Environment
 
  |
-| **OpenAI** | LLM Engine | API Key (`gpt-4o-mini` / `gpt-4o`)
+| **OpenAI** | LLM Engine | API Key
 
  |
 | **Notion** | Workspace & Async Review | Integration Token & Target Database Access

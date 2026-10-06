@@ -141,17 +141,23 @@ Copies the final output from the Publisher into the Notion Decision Memo workspa
 
 | Service | Purpose | Required Credentials / Scope |
 | --- | --- | --- |
-| **LangFlow** | Orchestration & Multi-Agent Flow Builder | Local Instance or Hosted Environment
-
- |
-| **OpenAI** | LLM Engine | API Key
-
- |
-| **Notion** | Workspace & Async Review | Integration Token & Target Database Access
-
- |
+| **LangFlow** | Orchestration & Multi-Agent Flow Builder | Local Instance or Hosted Environment |
+| **OpenAI** | LLM Engine | API Key (gpt-4o-mini / gpt-4o) |
+| **Notion** | Workspace & Async Review | Integration Token & Target Database Access |
 
 ---
+
+## Repository Contents
+
+* `README.md` — Complete architecture overview, system design, and component breakdown[cite: 66].
+
+* `Decision Brief` — Input template structure and guidelines for drafting product decision briefs[cite: 65].
+
+* `Multi-Agent.pdf` — Detailed guide and workflow documentation covering the step-by-step multi-agent architecture[cite: 65].
+
+* `Notion Output.pdf` — Sample output specifications and decision memo templates formatted for direct Notion export[cite: 65].
+
+* `Prompt Library for Multi-Agent LangFlow Demo.pdf` — Complete collection of system prompts, constraints, and instructions for all pipeline agents[cite: 65].
 
 
 ---
